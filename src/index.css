@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+    --color-*: initial;
+    --color-purple: #9e78cf;
+    --color-purplee: #7F50BE;
+    --color-card: #15101c;
+    --color-white: #ffffff;
+    --color-whitee: #B5B5B5;
+    --color-page: #0d0714;
+    --color-biggercard: #1d1825;
+    --color-grey: #777777;
+    --color-green: #78cfb0;
+
+    --font-sans: "Inter", sans-serif;
+}

@@ -1,0 +1,42 @@
+import { cva, type VariantProps } from "class-variance-authority";
+import React from "react";
+
+
+const cardVariants = cva(
+    `
+    rounded-lg border border-solid bg-card border-card text-purple
+    `, 
+    {
+        variants: {
+            size: {
+                none: "",
+                primary: "p-4"
+            }
+        },
+        defaultVariants: {
+            size: "none"
+        }
+    }
+);
+
+interface CardProps extends VariantProps<typeof cardVariants>,
+    React.ComponentProps<"div"> {
+        as?: keyof React.JSX.IntrinsicElements
+    }
+
+export default function Card({ 
+    as = "div",
+    size,
+    children,
+    className,
+    ...props
+}: CardProps) {
+    return React.createElement(
+        as,
+        {
+            className: cardVariants({size, className}),
+            ...props
+        },
+        children
+    )
+}
