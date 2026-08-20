@@ -6,7 +6,7 @@ import PageHome from "./pages/page-home";
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/todo-app">
       <Routes>
         <Route element={<LayoutMain />}>
           <Route index element={<PageHome />} />
