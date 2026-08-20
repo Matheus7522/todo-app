@@ -80,7 +80,7 @@ export default function TaskItem({ className, task }: TaskItemProps) {
             onChange={(e) => setTaskTitle(e.target.value)}
             required
             autoFocus
-            className="flex-1"
+            className="w-40 lg:flex-1"
             />
             <div className="ml-auto flex gap-2 shrink-0">
                 <ButtonIcon

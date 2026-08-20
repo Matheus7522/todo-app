@@ -23,7 +23,7 @@ export default function PageHome()  {
                 </div>
             </div>
             
-            <div className="h-[320px] w-[450px] lg:mt-4 overflow-y-auto overflow-x-hidden min-h-0 scroll-thin scrollbar-thumb-purple-600 scrollbar-track-transparent custom-scroll">
+            <div className="lg:h-[320px] h-[320px] lg:w-[450px] lg:mt-4 overflow-y-auto overflow-x-hidden min-h-0 scroll-thin scrollbar-thumb-purple-600 scrollbar-track-transparent custom-scroll">
                 <TaskListPending />
             </div>
 
@@ -31,7 +31,7 @@ export default function PageHome()  {
                 <TaskSummary>Done - {checkedCount}</TaskSummary>
             </div>
 
-            <div className="h-[200px] w-[450px] min-h-0 lg:mt-5 overflow-auto overflow-y-auto overflow-x-hidden min-h-0 scroll-thin scrollbar-thumb-purple-600 scrollbar-track-transparent custom-scroll">
+            <div className="lg:h-[200px] h-[180px] lg:w-[450px] min-h-0 lg:mt-5 overflow-auto overflow-y-auto overflow-x-hidden min-h-0 scroll-thin scrollbar-thumb-purple-600 scrollbar-track-transparent custom-scroll">
                 <TaskListChecked />
             </div>
         </Card>
