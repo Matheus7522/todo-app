@@ -4,7 +4,7 @@ import React from "react";
 const containerVariants = cva("mx-auto", {
     variants: {
         size: {
-            md: "max-w-[558px] rounded-3xl px-2"
+            md: "py-4 px-3"
         }
     }
 })

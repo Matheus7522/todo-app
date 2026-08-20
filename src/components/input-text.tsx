@@ -8,7 +8,7 @@ const inputTextVariants = cva(
   {
     variants: {
       size: {
-        primary: "pb-2 px-2",
+        primary: "px-2",
         secondary: "px-2 h-9 sm:h-10 md:h-10 border rounded-lg",
       },
 

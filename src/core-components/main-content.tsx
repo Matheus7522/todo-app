@@ -11,7 +11,7 @@ export default function MainContent({
     ...props 
 }: MainContentProps) {
     return (
-    <main className={cx("text-purple mt-4 md:mt-8", className)} {...props}>
+    <main className={cx("text-purple mt-1 min-h-screen flex items-center justify-center", className)} {...props}>
         {children}
     </main>
     )

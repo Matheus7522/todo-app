@@ -1,5 +1,4 @@
 import Text from "../components/text";
-import BiggerCard from "../components/bigger-card";
 import ButtonIcon from "../components/button-icon";
 import Card from "../components/card";
 import Container from "../components/container";
@@ -30,11 +29,11 @@ export default function PageComponents() {
       </div>
 
       <div>
-          <Card size="primary">To study React fundamentals</Card>
+          <Card size="cardTask">To study React fundamentals</Card>
       </div>
 
       <div>
-        <BiggerCard size="none"></BiggerCard>
+        <Card size="none"></Card>
       </div>
     </div>
     </Container>

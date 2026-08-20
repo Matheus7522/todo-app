@@ -4,13 +4,14 @@ import React from "react";
 
 const cardVariants = cva(
     `
-    rounded-lg border border-solid bg-card border-card text-purple
+    rounded-xl border border-solid
     `, 
     {
         variants: {
             size: {
                 none: "",
-                primary: "p-4"
+                card: "lg:w-[583px] lg:h-[768px] lg:px-18 lg:py-12 bg-card border-card",
+                cardTask: "lg:w-[437px] lg:p-5 mb-3 bg-cardTask border-cardTask text-purple"
             }
         },
         defaultVariants: {
